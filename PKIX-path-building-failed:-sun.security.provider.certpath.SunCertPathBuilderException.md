@@ -39,7 +39,8 @@ sudo cp cacerts cacerts.bak
 
 证书可以从浏览器进行下载
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/25184f16-f260-4e9e-8f47-920fe6e7b6bf/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/15863367/176805586-5c2de7c1-ba9a-458e-a17b-70cce7867629.png)
+
 
 ```yaml
 sudo keytool -importcert -alias <证书别名> -file <导入的证书路径> -keystore cacerts
